@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/ormastes/simple/release/1.0.0/assets/brand/simple-iceman.svg" width="72" alt="Simple"></p>
+
 # simple-baremetal
 
 Minimal bare-metal "hello world" programs, linker scripts and RISC-V test programs for running Simple-oriented firmware experiments under QEMU.
